@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101326">
+  <meta name="description" content="Sylhety Talk — কথা বলুন নতুন মানুষের সঙ্গে, পরিচয় গোপন রেখে।">
+  <title>Sylhety Talk — Anonymous Chat</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="top">
+      <div class="brand-mark">ST</div>
+      <div><h1>Sylhety <span>Talk</span></h1><p>নতুন মানুষের সঙ্গে, নতুন কথা</p></div>
+      <div class="online"><i></i> Anonymous</div>
+    </header>
+
+    <section class="hero">
+      <div class="eyebrow">✦ RANDOM CHAT • WORLDWIDE</div>
+      <h2>অচেনা কারও সঙ্গে<br><span>কথা শুরু করুন</span></h2>
+      <p>কোনো অ্যাকাউন্ট নয়। শুধু কথা, সম্মান আর নতুন পরিচয়।</p>
+    </section>
+
+    <section class="chat-card">
+      <div class="chat-head">
+        <div><strong>আপনার চ্যাট</strong><small id="status">শুরু করতে নিচের বাটনে চাপ দিন</small></div>
+        <span class="secure">● Private session</span>
+      </div>
+      <div id="messages" class="messages">
+        <div class="welcome"><div class="bubble-icon">✦</div><b>Sylhety Talk-এ স্বাগতম!</b><p>Start Chat চাপলে আপনার জন্য একজন পার্টনার খোঁজা হবে।</p></div>
+      </div>
+      <form id="send-form" class="composer">
+        <input id="message-input" maxlength="1000" placeholder="আপনার মেসেজ লিখুন..." autocomplete="off" disabled>
+        <button id="send-button" type="submit" disabled aria-label="Send">➤</button>
+      </form>
+      <div class="controls">
+        <label class="choice">কোথায় খুঁজবেন?
+          <select id="preference"><option value="worldwide">Worldwide</option><option value="bangladesh">বাংলাদেশ</option></select>
+        </label>
+        <button id="start" class="primary">Start Chat</button>
+        <button id="skip" class="secondary" disabled>Next ↗</button>
+      </div>
+    </section>
+
+    <div class="safety"><b>নিরাপদ থাকুন</b><span>ব্যক্তিগত তথ্য, ঠিকানা বা পাসওয়ার্ড শেয়ার করবেন না। হয়রানি হলে Report করুন।</span><button id="report" disabled>Report</button></div>
+    <footer>© <span id="year"></span> Sylhety Talk · Be kind. Stay safe.</footer>
+  </main>
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>
